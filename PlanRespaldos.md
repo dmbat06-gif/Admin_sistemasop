@@ -488,9 +488,9 @@ systemctl enable --now proyecto-prune-remoto.timer
 
 ## 8. Evidencias de verificación
 
-Capturas tomadas en `tmqdmb` el 11/12/2026, guardadas en [`img/`](img/). Los comandos exactos de cada una están en [`docs/GUIA-EVIDENCIAS.md`](docs/GUIA-EVIDENCIAS.md).
+Capturas tomadas en `tmqdmb` el 11/12/2026, guardadas en [`img/`](img/).
 
-| # | Evidencia | Captura |
+| # | Captura |
 |---|---|---|
 | 1 | Permisos 600 de los secretos y sin contraseñas en el script | `permisos-proyectos.png` |
 | 2 | Primera copia completa por systemd | `primeracopia.png` |
